@@ -1,0 +1,6 @@
+{
+  "name": "BwDate - Botswana Dating Platform",
+  "description": "A high-converting dating website for singles in Botswana to meet, chat, and find relationships.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
